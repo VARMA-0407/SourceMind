@@ -128,7 +128,7 @@ flowchart TD
 **Prerequisites:** Docker + Docker Compose, a free [Groq API key](https://console.groq.com/keys), and optionally a free [Mistral API key](https://console.mistral.ai) (used as the RAGAS evaluator; falls back to Groq without it).
 
 ```bash
-git clone https://github.com/Saicharan519/sourcemind.git
+git clone https://github.com/VARMA-0407/sourcemind.git
 cd sourcemind
 cp .env.example backend/.env      # then edit backend/.env and set GROQ_API_KEY
 docker compose up --build
